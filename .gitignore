@@ -1,0 +1,14 @@
+# Dependency Directories
+node_modules/
+
+# Build and Release Outputs (Heavy .exe files)
+release/
+backend/release/
+
+# Local User Data & Secrets (CRITICAL: Taaki aapki API keys leak na hon)
+backend/data/
+.env
+
+# OS Metadata
+.DS_Store
+Thumbs.db
