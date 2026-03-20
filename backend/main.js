@@ -19,6 +19,8 @@ function createWindow() {
   // Backend start hone ke liye 1 second ka wait, fir localhost:5000 load karna
   setTimeout(() => {
     mainWindow.loadURL('http://localhost:5000');
+    // Ye line screen ke side mein Inspect Element (Console) khol degi
+    mainWindow.webContents.openDevTools();
   }, 1000);
 
   mainWindow.on('closed', function () {

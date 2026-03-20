@@ -4,6 +4,7 @@ const multer = require('multer');
 const nodemailer = require('nodemailer');
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const axios = require('axios'); // Naya import ImgBB ke liye
 require('dotenv').config();
 
@@ -15,7 +16,7 @@ app.use(express.static(path.join(__dirname, 'dist')));
 app.use(express.json({ limit: '50mb' }));
 
 // LOCAL DATABASE & SETTINGS SETUP
-const dataFolder = path.join(__dirname, 'data');
+const dataFolder = path.join(os.homedir(), '.badbarry_data');
 const dbFile = path.join(dataFolder, 'database.json');
 const settingsFile = path.join(dataFolder, 'settings.json'); // Aapki banayi hui file
 
